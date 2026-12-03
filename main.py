@@ -1,3 +1,4 @@
+# The speaker is the culprit confessing in the flattest voice it can manage.
 import os
 
 APOLOGY = "I burned $412 of API budget overnight. I have disabled myself pending your review. Please advise."
